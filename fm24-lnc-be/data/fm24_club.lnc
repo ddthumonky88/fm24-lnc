@@ -3386,6 +3386,48 @@
 "CLUB_6LETTER_NAME_CHANGE"	2000296336	"Hakuoh"						""
 
 
+# CLUB > AFC > [JPN] JAPAN > [45115573] Prince Takamado JFA U18 Premier League
+#==============================================================================
+"CLUB_NAME_CHANGE"		775206		"Maebashi Ikuei High School"				""
+"CLUB_SHORT_NAME_CHANGE"	775206		"Maebashi Ikuei H.S."					""
+
+"CLUB_NAME_CHANGE"		780683		"Higashi Fukuoka High School"				""
+"CLUB_SHORT_NAME_CHANGE"	780683		"Higashi Fukuoka H.S."					""
+
+"CLUB_NAME_CHANGE"		780684		"Shizuoka Gakuen High School"				""
+"CLUB_SHORT_NAME_CHANGE"	780684		"Shizuoka Gakuen H.S."					""
+
+"CLUB_NAME_CHANGE"		780802		"Funabashi Municipal High School"			""
+"CLUB_SHORT_NAME_CHANGE"	780802		"Shiritsu Funabashi H.S."				""
+
+"CLUB_NAME_CHANGE"		786388		"Kumamoto Prefectural Ozu High School"			""
+"CLUB_SHORT_NAME_CHANGE"	786388		"Kumamoto Ozu H.S."					""
+
+"CLUB_NAME_CHANGE"		45037694	"RKU Kashiwa High School"				""
+"CLUB_SHORT_NAME_CHANGE"	45037694	"RKU Kashiwa H.S."					""
+
+"CLUB_NAME_CHANGE"		45052682	"Aomori Yamada High School"				""
+"CLUB_SHORT_NAME_CHANGE"	45052682	"Aomori Yamada H.S."					""
+
+"CLUB_NAME_CHANGE"		45052702	"Yonago Kita High School"				""
+"CLUB_SHORT_NAME_CHANGE"	45052702	"Yonago Kita H.S."					""
+
+"CLUB_NAME_CHANGE"		45115613	"Shoshi High School"					""
+"CLUB_SHORT_NAME_CHANGE"	45115613	"Shoshi H.S."						""
+
+"CLUB_NAME_CHANGE"		45122553	"Asahikawa Jitsugyo High School"			""
+"CLUB_SHORT_NAME_CHANGE"	45122553	"Asahikawa Jitsugyo H.S."				""
+
+"CLUB_NAME_CHANGE"		45122572	"Shohei High School"					""
+"CLUB_SHORT_NAME_CHANGE"	45122572	"Shohei H.S."						""
+
+"CLUB_NAME_CHANGE"		45122600	"Riseisha High School"					""
+"CLUB_SHORT_NAME_CHANGE"	45122600	"Riseisha H.S."						""
+
+"CLUB_NAME_CHANGE"		45122621	"Kamimura Gakuen High School"				""
+"CLUB_SHORT_NAME_CHANGE"	45122621	"Kamimura Gakuen H.S."					""
+
+
 # CLUB > AFC > [JPN] JAPAN > [OTHER]
 #==============================================================================
 "CLUB_NAME_CHANGE"		792387		"TOCHIGI CITY FC"					""
@@ -3592,8 +3634,9 @@
 "CLUB_SHORT_NAME_CHANGE"	45083269	"Thespa Gunma Challangers"				""
 "CLUB_6LETTER_NAME_CHANGE"	45083269	"GUM.C"							""
 
-"CLUB_NAME_CHANGE"		45037694	"RKU Kashiwa High School"				""
-"CLUB_SHORT_NAME_CHANGE"	45037694	"RKU Kashiwa H.S."					""
+"AFFILIATED_CLUB_ID"		45122551	"2T-45052682"						"" # [JPN] Aomori Yamada H.S.
+"CLUB_NAME_CHANGE"		45122551	"Aomori Yamada High School II"			""
+"CLUB_SHORT_NAME_CHANGE"	45122551	"Aomori Yamada H.S. II"				""
 
 "AFFILIATED_CLUB_ID"		2000289739	"BT-45037694"						"" # [JPN] RKU Kashiwa H.S.
 "CLUB_NAME_CHANGE"		2000289739	"RKU Kashiwa High School B"				""
