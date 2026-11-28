@@ -1,26 +1,31 @@
 # PEOPLE > [ARG] ARGENTINA
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		2000278648		"Mario José"			"Pelusa Martinez"			"Martinez"
 
 
 # PEOPLE > [AUS] AUSTRALIA
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		2000017089		"Nathan"			""					"Nguyen"
 "CHANGE_PLAYER_NAME"		2000085495		"Ian"				""					"Nguyen"
 
 
 # PEOPLE > [BLR] BELARUS
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		17031217		"Anton"				"Anton Nguyen"				"Nguyen"
 
 
+# PEOPLE > [BEL] BELGIUM
+#==============================================================================================================================
+"CHANGE_PLAYER_NAME"		2000254627		"Lenn-Minh Quang"		"Tran Lenn-Minh Quang"			"Tran"
+
+
 # PEOPLE > [BRA] BRAZIL
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		3300195			"Luiz Felipe"			""					"Scolari"
 
 
 # PEOPLE > [CAM] CAMBODIA
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		23099129		"Udom"				"Prak Mony Udom"			"Prak Mony"
 "CHANGE_PLAYER_NAME"		23268662		"Dani"				"Dani Kouch"				"Kouch"
 "CHANGE_PLAYER_NAME"		23350209		"Boris"				"Boris Kok"				"Kok"
@@ -39,7 +44,7 @@
 
 
 # PEOPLE > [CHN] CHINA PR
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		132076			"Taiyi"				"Meng Taiyi"				"Meng"
 "CHANGE_PLAYER_NAME"		132125			"Zhanbo"			"Xiao Zhanbo"				"Xiao"
 "CHANGE_PLAYER_NAME"		132225			"Li"				"Zeng Li"				"Zeng"
@@ -199,11 +204,17 @@
 "CHANGE_PLAYER_NAME"		23455815		"Songyu"			"Cai Songyu"				"Cai"
 "CHANGE_PLAYER_NAME"		23456444		"Abdulmalik"			"Abdulmalik Tayir"			"Tayir"
 "CHANGE_PLAYER_NAME"		23466927		"Nebijan"			"Nebijan Muhmet"			"Muhmet"
+"CHANGE_PLAYER_NAME"		23466930		"Tenglong"			"Li Tenglong"				"Li"
+"CHANGE_PLAYER_NAME"		23467064		"Xuyao"				"Bai Xuyao"				"Bai"
 "CHANGE_PLAYER_NAME"		29197533		"Zhenyu"			"He Zhenyu"				"He"
+"CHANGE_PLAYER_NAME"		34039774		"Shihua"			"He Shihua"				"He"
+"CHANGE_PLAYER_NAME"		34040503		"Jixin"				"Feng Jixin"				"Feng"
 "CHANGE_PLAYER_NAME"		34043359		"Memet-Raim"			"Memet-Raim Memet-Ali"			"Memet-Ali"
 "CHANGE_PLAYER_NAME"		34043908		"Dilyimit"			"Dilyimit Tudi"				"Tudi"
 "CHANGE_PLAYER_NAME"		34044320		"Bughrahan"			"Bughrahan Iskandar"			"Iskandar"
+"CHANGE_PLAYER_NAME"		34046403		"Guokang"			"Chen Guokang"				"Chen"
 "CHANGE_PLAYER_NAME"		34054188		"Ablahan"			"Ablahan Haliq"				"Haliq"
+"CHANGE_PLAYER_NAME"		45094913		"Jingshi"			"Wang Jingshi"				"Wang"
 "CHANGE_PLAYER_NAME"		2000070330		"Lianzhu"			"Lyu Lianzhu"				"Lyu"
 "CHANGE_PLAYER_NAME"		2000086457		"Daochi"			"Ye Daochi"				"Ye"
 "CHANGE_PLAYER_NAME"		2000095263		"Afrden"			"Afrden Asqer"				"Asqer"
@@ -233,12 +244,19 @@
 
 
 # PEOPLE > [TPE] CHINESE TAIPEI
-#====================================================================================
+#==============================================================================================================================
+"CHANGE_PLAYER_NAME"		23244413		"Chia-chung"			"Wang Chia-chung"			"Wang"
 "CHANGE_PLAYER_NAME"		67071601		"Yaki Aythany"			"Yaki Yen"				"Yen Tavio"
+"CHANGE_PLAYER_NAME"		2000110708		"Fan-shao"			"Hsu Fan-shao"				"Hsu"
+
+
+# PEOPLE > [FRA] FRANCE
+#==============================================================================================================================
+"CHANGE_PLAYER_NAME"		2000237622		"Abdel-Amine Duc Vinh"		"Abdel-Amine Tran"			"Tran"
 
 
 # PEOPLE > [GER] GERMANY
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		1277			"Oliver"			""					"Kahn"
 "CHANGE_PLAYER_NAME"		3601220			"Marco"				""					"Rose"
 "CHANGE_PLAYER_NAME"		35015767		"Thomas"			""					"Tuchel"
@@ -246,23 +264,24 @@
 
 
 # PEOPLE > [HKG] HONG KONG
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		23078403		"Awal"				""					"Mahama"
 
 
 # PEOPLE > [IDN] INDONESIA
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		66038088		"Yu-Jun"			"Lee Yu-Jun"				"Lee"
 
 
 # PEOPLE > [ISR] ISRAEL
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		42077904		"Michael-Califa"		"Carlos Fartook"			"Fartook"
 
 
 # PEOPLE > [JPN] JAPAN
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		781568			"Shogo"				""					"Sakurai"
+"CHANGE_PLAYER_NAME"		45008087		"Yuma"				""					"Sato"
 "CHANGE_PLAYER_NAME"		45030035		"Kosuke"			""					"Yamazaki"
 "CHANGE_PLAYER_NAME"		45053691		"Il-Gyu"			"Park Il-Gyu"				"Park"
 "CHANGE_PLAYER_NAME"		45070522		"Hiroki"			""					"Kishimoto"
@@ -281,14 +300,14 @@
 
 
 # PEOPLE > [PRK] KOREA DPR
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		785678			"Yong-Gi"			"Ryang Yong-Gi"				"Ryang"
 "CHANGE_PLAYER_NAME"		45002172		"Tae-Se"			"Jong Tae-Se"				"Jong"
 "CHANGE_PLAYER_NAME"		2000101541		"In-Ju"				"Mun In-Ju"				"Mun"
 
 
 # PEOPLE > [KOR] KOREA REPUBLIC
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		781180			"Bo-Kwan"			"Hwang Bo-Kwan"				"Hwang"
 "CHANGE_PLAYER_NAME"		5701204			"Oh-Kyun"			"Gong Oh-Kyun"				"Gong"
 "CHANGE_PLAYER_NAME"		5701222			"Moon-Sik"			"Choi Moon-Sik"				"Choi"
@@ -460,60 +479,70 @@
 
 
 # PEOPLE > [KGZ] KYRGYZSTAN
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		59069952		"Kayrat"			""					"Zhyrgalbek uulu"
 
 
 # PEOPLE > [LAO] LAOS
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		34011945		"Billy"				""					"Ketkeophomphone"
 "CHANGE_PLAYER_NAME"		2000199678		"Damoth"			""					"Thongkhamsavath"
 
 
 # PEOPLE > [MYA] MYANMAR
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		88024102		"Labu"				"Labu Pan"				"Pan"
 
 
 # PEOPLE > [NED] NETHERLANDS
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		2000139645		"Dirkina Wilhelmina"		"Ingrid Paul"				"Paul"
 
 
 # PEOPLE > [NOR] NORWAY
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		53009680		"Ngoc Huynh"			"Son Ngoc Huynh"			"Son"
 "CHANGE_PLAYER_NAME"		53148091		"Hiep Huynh"			"Tran Hiep Huynh"			"Tran"
 
 
 # PEOPLE > [PHI] PHILIPPINES
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		45109177		"Jefferson David"		"Jefferson Tabinas"			"Tabinas"
 "CHANGE_PLAYER_NAME"		2000091503		"Paul Bismarck"			"Paul Tabinas"				"Tabinas"
 
 
 # PEOPLE > [POL] POLAND
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		717364			"Maciej"			""					"Skorza"
 
 
 # PEOPLE > [ROU] ROMANIA
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		57088922		"Anamaria Ionela"		"Anamaria Prodan"			"Reghecampf"
 
 
+# PEOPLE > [RUS] RUSSIA
+#==============================================================================================================================
+"CHANGE_PLAYER_NAME"		2000200523		"Albina Alexandrovna"		"Albina Slautina"			"Slautina"
+
+
+# PEOPLE > [RSA] SOUTH AFRICA
+#==============================================================================================================================
+"CHANGE_PLAYER_NAME"		65002616		"Walter"			""					"Maponyane"
+
+
 # PEOPLE > [SUI] SWITZERLAND
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		84161855		"Bung Tsai"			""					"Freimann"
 
 
 # PEOPLE > [TJK] TAJIKISTAN
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		59130379		"Tabrez"			""					"Davlatmir"
 
 
 # PEOPLE > [THA] THAILAND
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		141348			"Kraikiat"			""					"Koonthanasap"
 "CHANGE_PLAYER_NAME"		143868			"Chinnachot"			""					"Natasan"
 "CHANGE_PLAYER_NAME"		1037470			"Keeree"			""					"Kanjanapas"
@@ -548,8 +577,13 @@
 "CHANGE_PLAYER_NAME"		2000315377		"Tossapol"			""					"Sritecha"
 
 
+# PEOPLE > [USA] USA
+#==============================================================================================================================
+"CHANGE_PLAYER_NAME"		2000243743		"Cyrus Ryuichi"			"Cyrus Tran"				"Tran"
+
+
 # PEOPLE > [VIE] VIETNAM
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		759627			"Van Hien"			"Le Van Hien"				"Le"
 "CHANGE_PLAYER_NAME"		1033928			"Trong Binh"			"Tran Trong Binh"			"Tran"
 "CHANGE_PLAYER_NAME"		5639263			"Quoc Long"			"Nguyen Quoc Long"			"Nguyen"
@@ -572,6 +606,7 @@
 "CHANGE_PLAYER_NAME"		23296802		"K' Toan"			"K' Toan"				""
 "CHANGE_PLAYER_NAME"		23296803		"K' Tan"			"K' Tan"				""
 "CHANGE_PLAYER_NAME"		23297698		"Van Viet"			"Nguyen Van Viet"			"Nguyen"
+"CHANGE_PLAYER_NAME"		23299504		"Hoai Xuan"			"Diep Hoai Xuan"			"Diep"
 "CHANGE_PLAYER_NAME"		23300118		"Xuan Nam"			"Nguyen Xuan Nam"			"Nguyen"
 "CHANGE_PLAYER_NAME"		23302414		"Van Anh Phi Pha"		"Dang Van Anh Phi Pha"			"Dang"
 "CHANGE_PLAYER_NAME"		23303644		"Phong Hong Duy"		"Nguyen Phong Hong Duy"			"Nguyen"
