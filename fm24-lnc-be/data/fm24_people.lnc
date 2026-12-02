@@ -203,6 +203,7 @@
 "CHANGE_PLAYER_NAME"		23450826		"Guan'ou"			"Sun Guan'ou"				"Sun"
 "CHANGE_PLAYER_NAME"		23455815		"Songyu"			"Cai Songyu"				"Cai"
 "CHANGE_PLAYER_NAME"		23456444		"Abdulmalik"			"Abdulmalik Tayir"			"Tayir"
+"CHANGE_PLAYER_NAME"		23464568		"Le"				"Zhang Le"				"Zhang"
 "CHANGE_PLAYER_NAME"		23466927		"Nebijan"			"Nebijan Muhmet"			"Muhmet"
 "CHANGE_PLAYER_NAME"		23466930		"Tenglong"			"Li Tenglong"				"Li"
 "CHANGE_PLAYER_NAME"		23467064		"Xuyao"				"Bai Xuyao"				"Bai"
@@ -261,6 +262,11 @@
 "CHANGE_PLAYER_NAME"		3601220			"Marco"				""					"Rose"
 "CHANGE_PLAYER_NAME"		35015767		"Thomas"			""					"Tuchel"
 "CHANGE_PLAYER_NAME"		2000121503		"Fabian"			""					"Vy-Ngoc"
+
+
+# PEOPLE > [GRE] GREECE
+#====================================================================================
+"CHANGE_PLAYER_NAME"		36042056		"Evangelos"			"Vangelis Marinakis"			"Marinakis"
 
 
 # PEOPLE > [HKG] HONG KONG
@@ -523,6 +529,9 @@
 
 # PEOPLE > [RUS] RUSSIA
 #==============================================================================================================================
+"CHANGE_PLAYER_NAME"		477032			"Vladimir"			""					"Tskhovrebov"
+"CHANGE_PLAYER_NAME"		5700547			"Denis Vladimirovich"		"Denis Laktionov"			"Laktionov"
+"CHANGE_PLAYER_NAME"		58048188		"Vissarion Vakhtangovich"	"Vissarion Zoidze"			"Zoidze"
 "CHANGE_PLAYER_NAME"		2000200523		"Albina Alexandrovna"		"Albina Slautina"			"Slautina"
 
 
@@ -575,6 +584,13 @@
 "CHANGE_PLAYER_NAME"		97203114		"Thanawat"			""					"Montree"
 "CHANGE_PLAYER_NAME"		2000200879		"Sirimongkol"			""					"Rattanapoom"
 "CHANGE_PLAYER_NAME"		2000315377		"Tossapol"			""					"Sritecha"
+
+
+# PEOPLE > [UKR] UKRAINE
+#====================================================================================
+"CHANGE_PLAYER_NAME"		478477			"Vadym Volodymyrovych"		"Vadym Deonas"				"Deonas"
+"CHANGE_PLAYER_NAME"		5311213			"Vadym Stepanovych"		"Vadym Kharchenko"			"Kharchenko"
+"CHANGE_PLAYER_NAME"		5325172			"Yuriy Ivanovych"		"Yuriy Kravchenko"			"Kravchenko"
 
 
 # PEOPLE > [USA] USA
