@@ -265,7 +265,7 @@
 
 
 # PEOPLE > [GRE] GREECE
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		36042056		"Evangelos"			"Vangelis Marinakis"			"Marinakis"
 
 
@@ -587,7 +587,7 @@
 
 
 # PEOPLE > [UKR] UKRAINE
-#====================================================================================
+#==============================================================================================================================
 "CHANGE_PLAYER_NAME"		478477			"Vadym Volodymyrovych"		"Vadym Deonas"				"Deonas"
 "CHANGE_PLAYER_NAME"		5311213			"Vadym Stepanovych"		"Vadym Kharchenko"			"Kharchenko"
 "CHANGE_PLAYER_NAME"		5325172			"Yuriy Ivanovych"		"Yuriy Kravchenko"			"Kravchenko"
@@ -602,6 +602,7 @@
 #==============================================================================================================================
 "CHANGE_PLAYER_NAME"		759627			"Van Hien"			"Le Van Hien"				"Le"
 "CHANGE_PLAYER_NAME"		1033928			"Trong Binh"			"Tran Trong Binh"			"Tran"
+"CHANGE_PLAYER_NAME"		5639225			"Minh Hieu"			"Nguyen Tran Minh Hieu"			"Nguyen Tran"
 "CHANGE_PLAYER_NAME"		5639263			"Quoc Long"			"Nguyen Quoc Long"			"Nguyen"
 "CHANGE_PLAYER_NAME"		8550399			"Cong Vinh"			"Le Cong Vinh"				"Le"
 "CHANGE_PLAYER_NAME"		15046529		"Martin"			"Lo Martin"				"Lo"
@@ -613,7 +614,9 @@
 "CHANGE_PLAYER_NAME"		23048561		"Quach Tan"			"Giang Tran Quach Tan"			"Giang Tran"
 "CHANGE_PLAYER_NAME"		23048569		"Van Dai"			"Ngan Van Dai"				"Ngan"
 "CHANGE_PLAYER_NAME"		23048613		"Duc Nhan"			"Nguyen Duc Nhan"			"Nguyen"
+"CHANGE_PLAYER_NAME"		23048731		"Minh Thai"			"Nguyen Tran Minh Thai"			"Nguyen Tran"
 "CHANGE_PLAYER_NAME"		23049163		"Quoc Viet"			"Tran Quoc Viet"			"Tran"
+"CHANGE_PLAYER_NAME"		23082004		"Mi La"				"Nguyen Tran Mi La"			"Nguyen Tran"
 "CHANGE_PLAYER_NAME"		23093295		"Dinh Bao"			"Nguyen Dinh Bao"			"Nguyen"
 "CHANGE_PLAYER_NAME"		23093299		"Anh Quang"			"Lam Anh Quang"				"Lam"
 "CHANGE_PLAYER_NAME"		23093318		"Tan Tai"			"Nguyen Tan Tai"			"Nguyen"
@@ -624,6 +627,7 @@
 "CHANGE_PLAYER_NAME"		23296802		"K' Toan"			"K' Toan"				""
 "CHANGE_PLAYER_NAME"		23296803		"K' Tan"			"K' Tan"				""
 "CHANGE_PLAYER_NAME"		23297698		"Van Viet"			"Nguyen Van Viet"			"Nguyen"
+"CHANGE_PLAYER_NAME"		23297732		"Thanh Vu"			"Pham Tran Thanh Vu"			"Pham Tran"
 "CHANGE_PLAYER_NAME"		23299504		"Hoai Xuan"			"Diep Hoai Xuan"			"Diep"
 "CHANGE_PLAYER_NAME"		23300118		"Xuan Nam"			"Nguyen Xuan Nam"			"Nguyen"
 "CHANGE_PLAYER_NAME"		23302414		"Van Anh Phi Pha"		"Dang Van Anh Phi Pha"			"Dang"
@@ -654,6 +658,7 @@
 "CHANGE_PLAYER_NAME"		97203348		"Hong Thach"			"Ho Hong Thach"				"Ho"
 "CHANGE_PLAYER_NAME"		97208127		"Thanh Vi"			"Le Nguyen Thanh Vi"			"Le Nguyen"
 "CHANGE_PLAYER_NAME"		97208140		"Davide"			"Nguyen Duc Davide"			"Nguyen Duc"
+"CHANGE_PLAYER_NAME"		97208179		"Minh Tri"			"Nguyen Pham Minh Tri"			"Nguyen Pham"
 "CHANGE_PLAYER_NAME"		97208330		"Hoang Hung"			"Cao Tran Hoang Hung"			"Cao Tran"
 "CHANGE_PLAYER_NAME"		97208387		"Quan"				"Au Duong Quan"				"Au Duong"
 "CHANGE_PLAYER_NAME"		2000013906		"Thien Toan"			"Pham Thien Toan"			"Pham"
@@ -661,6 +666,7 @@
 "CHANGE_PLAYER_NAME"		2000030111		"E Xal"				"Tieu E Xal"				"Tieu"
 "CHANGE_PLAYER_NAME"		2000038346		"Duc Thanh"			"Ngo Duc Thanh"				"Ngo"
 "CHANGE_PLAYER_NAME"		2000090400		"Tuan Kiet"			"Bui Nguyen Tuan Kiet"			"Bui Nguyen"
+"CHANGE_PLAYER_NAME"		2000090468		"Bao Tuan"			"Tran Pham Bao Tuan"			"Tran Pham"
 "CHANGE_PLAYER_NAME"		2000133911		"Viktor"			"Le Viktor"				"Le Khac"
 "CHANGE_PLAYER_NAME"		2000151777		"Lawrence Minh Khang"		"Caruso Minh Khang"			"Caruso"
 "CHANGE_PLAYER_NAME"		2000194153		"Gia Huy"			"Phong Gia Huy"				"Phong"
@@ -669,9 +675,10 @@
 "CHANGE_PLAYER_NAME"		2000199178		"Brandon"			"Brandon Ly"				"Ly"
 "CHANGE_PLAYER_NAME"		2000212663		"Bao Trung"			"La Nguyen Bao Trung"			"La Nguyen"
 "CHANGE_PLAYER_NAME"		2000213855		"K' Mis"			"K' Mis"				""
+"CHANGE_PLAYER_NAME"		2000225930		"Andrej An Khanh"		"Andrej Nguyen"				"Nguyen"
 "CHANGE_PLAYER_NAME"		2000243529		"Huy Ta"			"Nguyen Huy Ta"				"Nguyen"
 "CHANGE_PLAYER_NAME"		2000258083		"Simon Nhu Thong"		"Simon Vu"				"Vu"
-"CHANGE_PLAYER_NAME"		2000268566		"Damian"			"Damian Vu Thanh"			"Vu Thanh"
+"CHANGE_PLAYER_NAME"		2000268566		"Damian Thanh An"		"Damian Vu"				"Vu"
 "CHANGE_PLAYER_NAME"		2000270807		"Anh Khoi"			"Pham Anh Khoi"				"Pham"
 "CHANGE_PLAYER_NAME"		2000281257		"Alex"				"Bui Alex"				"Bui"
 "CHANGE_PLAYER_NAME"		2000282862		"Minh Khoi"			"Nguyen Le Minh Khoi"			"Nguyen Le"
@@ -679,5 +686,6 @@
 "CHANGE_PLAYER_NAME"		2000283541		"Huynh Duc"			"Nguyen Le Huynh Duc"			"Nguyen Le"
 "CHANGE_PLAYER_NAME"		2000287328		"Danh Tu"			"Nguyen Pham Danh Tu"			"Nguyen Pham"
 "CHANGE_PLAYER_NAME"		2000287730		"Hoang Nam"			"Nguyen Hoang Nam"			"Nguyen"
+"CHANGE_PLAYER_NAME"		2000288148		"Tien Dat"			"Tran Pham Tien Dat"			"Tran Pham"
 "CHANGE_PLAYER_NAME"		2000311579		"Lee Minh Hoang"		"Williams Minh Hoang"			"Williams"
 "CHANGE_PLAYER_NAME"		2000324437		"Minh Quang"			"Pham Ngo Minh Quang"			"Pham Ngo"

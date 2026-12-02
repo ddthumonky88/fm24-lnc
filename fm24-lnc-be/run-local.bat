@@ -44,12 +44,16 @@ if not defined MAVEN_CMD if exist "%USERPROFILE%\.m2\wrapper\dists" (
 
 set "PATH=%JAVA_HOME%\bin;%PATH%"
 set "LNC_FILES_DIR=%~dp0data"
+if not defined FM24_GAME_LNC_DIR if exist "D:\Games\Epic Games\FootballManager24\data\database\db\2430\lnc\all" (
+    set "FM24_GAME_LNC_DIR=D:\Games\Epic Games\FootballManager24\data\database\db\2430\lnc\all"
+)
 
 echo Starting FM24 LNC Java Backend...
 echo Project: %~dp0
 echo Java:   %JAVA_HOME%
 if defined MAVEN_CMD (echo Maven:  %MAVEN_CMD%) else (echo Maven:  not found - using the existing JAR)
 echo LNC:    %LNC_FILES_DIR%
+if defined FM24_GAME_LNC_DIR echo Game:   %FM24_GAME_LNC_DIR%
 echo Swagger: http://localhost:3001/docs
 echo.
 

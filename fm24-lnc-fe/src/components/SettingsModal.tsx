@@ -31,7 +31,7 @@ import {
 } from '../services/api';
 
 const DEFAULT_LOCAL_LNC_DIR =
-  'D:\\Games\\FM24_2026\\FootballManager24\\data\\database\\db\\2430\\lnc\\all';
+  'D:\\Games\\Epic Games\\FootballManager24\\data\\database\\db\\2430\\lnc\\all';
 
 interface SettingsModalProps {
   open: boolean;
@@ -262,7 +262,7 @@ export default function SettingsModal({ open, onClose, onRefreshData }: Settings
                         <Input
                           value={formData.lncDir}
                           onChange={(e) => setFormData({ ...formData, lncDir: e.target.value })}
-                          placeholder="D:\Games\FM24_2026\FootballManager24\data\database\db\2430\lnc\all"
+                          placeholder="D:\Games\Epic Games\FootballManager24\data\database\db\2430\lnc\all"
                           prefix={<FolderOpenOutlined className="text-slate-400" />}
                           className="flex-1 font-mono text-xs"
                           allowClear

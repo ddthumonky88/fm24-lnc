@@ -47,3 +47,4 @@ springdoc:
 
 app:
   lnc-dir: ${LNC_FILES_DIR:./data}
+  game-lnc-dir: ${FM24_GAME_LNC_DIR:}
