@@ -1,4 +1,4 @@
-﻿
+
 
 # CLUB > AFC > [AUS] AUSTRALIA > [129985] A-League Men (23/24)
 #==============================================================================
@@ -3622,6 +3622,9 @@
 
 "CLUB_NAME_CHANGE"		792463		"Veroskronos Tsuno"					""
 "CLUB_SHORT_NAME_CHANGE"	792463		"Veroskronos Tsuno"					""
+
+"CLUB_NAME_CHANGE"		45015457	"Mitsubishi Yowa Soccer Club"				""
+"CLUB_SHORT_NAME_CHANGE"	45015457	"Mitsubishi Yowa"					""
 
 "AFFILIATED_CLUB_ID"		45122793	"BT-792387"						"" # [JPN] TOCHIGI CITY
 "CLUB_NAME_CHANGE"		45122793	"TOCHIGI CITY B"					""
@@ -8564,7 +8567,7 @@
 "CLUB_NAME_CHANGE"		2000237614	"NutiFood-JMG FC"					""
 "CLUB_SHORT_NAME_CHANGE"	2000237614	"NutiFood-JMG"						""
 #"CLUB_6LETTER_NAME_CHANGE"	2000237614	"NutiFood"						""
-#"CLUB_3LETTER_NAME_CHANGE"	2000237614	"NUTI"							""
+"CLUB_3LETTER_NAME_CHANGE"	2000237614	"NTF"							""
 
 "AFFILIATED_CLUB_ID"		2000324303	"BT-5627026"						"" # [VIE] Hoang Anh Gia Lai
 "CLUB_CITY_CHANGE"		2000324303	"5627039"						"" # <Gia Lai (GL)>
